@@ -1,0 +1,15 @@
+metric,value
+source_file,practice-data.working.csv
+record_count,160
+field_count,6
+event_id_unique,160
+event_id_duplicates,0
+order_id_unique,160
+order_id_duplicates,0
+updated_at_min,2026-01-01T08:00:00Z
+updated_at_max,2026-01-07T23:00:00Z
+updated_at_null_count,0
+updated_at_unparseable,0
+updated_at_sorted_ascending,True
+updated_at_step_seconds,3600
+updated_at_duplicate_timestamps,0

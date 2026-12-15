@@ -1,0 +1,8 @@
+T01 PASS | 160 records; event_id 160 unique/0 dup; order_id 160 unique/0 dup; ts 2026-01-01T08:00:00Z..2026-01-07T23:00:00Z; 0 null; sorted=True
+T02a PASS | record_count=0; event_id unique=0; ts min=None
+T02b PASS | record_count=0; field_count=0; schema_matches=False
+T03 PASS | 161 records; event_id dup={'EVENT-0001': 2}; order_id dup={'ORDER-0001': 2}
+T04 PASS | null_count=1; unparseable=[{'line': 6, 'value': '01/01/2026 11:00'}]
+T05 PASS | sorted_ascending=False; out_of_order_lines=[12]
+T06 PASS | 6b71894a8116d422.. == 6b71894a8116d422..
+T07 PASS | mismatches: none

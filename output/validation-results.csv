@@ -1,0 +1,9 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (practice-data.csv),160 records; event_id & order_id 160 unique/0 dup; updated_at 2026-01-01T08:00:00Z..2026-01-07T23:00:00Z; 0 null; sorted,160 records; event_id 160 unique/0 dup; order_id 160 unique/0 dup; ts 2026-01-01T08:00:00Z..2026-01-07T23:00:00Z; 0 null; sorted=True,Pass,logs/T01_normal.log; output/profile-report.json
+T02a,Missing input: header-only file,No crash; record_count=0; min/max timestamp null; 0 unique keys,record_count=0; event_id unique=0; ts min=None,Pass,tests/T02a_header_only.csv
+T02b,Missing input: zero-byte file,No crash; record_count=0; field_count=0; schema_matches_dictionary=False,record_count=0; field_count=0; schema_matches=False,Pass,tests/T02b_zero_byte.csv
+T03,Constraint violation: duplicate key (row 1 appended again),161 records; event_id & order_id each 1 duplicated value (EVENT-0001/ORDER-0001),161 records; event_id dup={'EVENT-0001': 2}; order_id dup={'ORDER-0001': 2},Pass,tests/T03_duplicate_keys.csv
+T04,Constraint violation: null + wrong-format timestamp,1 null and 1 unparseable timestamp reported; not silently filled,"null_count=1; unparseable=[{'line': 6, 'value': '01/01/2026 11:00'}]",Pass,tests/T04_bad_timestamps.csv
+T05,Constraint violation: two rows swapped (ordering),sorted_ascending=False; 1 out-of-order line flagged,sorted_ascending=False; out_of_order_lines=[12],Pass,tests/T05_out_of_order.csv
+T06,Original input unmodified after all runs,Original input unchanged: original SHA-256 == working-copy SHA-256,6b71894a8116d422.. == 6b71894a8116d422..,Pass,input/SHA256SUMS.txt
+T07,Cross-check vs supplied profile-report.json,All compared metrics equal,mismatches: none,Pass,reference/supplied-profile-report.json

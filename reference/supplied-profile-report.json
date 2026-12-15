@@ -1,0 +1,36 @@
+{
+  "source_file": "practice-data.csv",
+  "record_count": 160,
+  "field_count": 6,
+  "fields": [
+    "event_id",
+    "order_id",
+    "updated_at",
+    "region",
+    "amount",
+    "status"
+  ],
+  "event_id_total": 160,
+  "event_id_unique": 160,
+  "event_id_duplicates": 0,
+  "order_id_total": 160,
+  "order_id_unique": 160,
+  "order_id_duplicates": 0,
+  "updated_at_min": "2026-01-01T08:00:00Z",
+  "updated_at_max": "2026-01-07T23:00:00Z",
+  "updated_at_null_count": 0,
+  "updated_at_sorted_ascending": true,
+  "region_counts": {
+    "South": 47,
+    "East": 41,
+    "North": 40,
+    "West": 32
+  },
+  "status_counts": {
+    "pending": 62,
+    "closed": 51,
+    "open": 47
+  },
+  "amount_min": 102,
+  "amount_max": 990
+}
