@@ -89,7 +89,7 @@ flowchart LR
 
 ```bash
 # 1. Clone
-git clone https://github.com/<your-username>/retail-etl-profile-source-data.git
+git clone https://github.com/Priyam-cloud/retail-etl-profile-source-data.git
 cd retail-etl-profile-source-data
 
 # 2. Profile the data
@@ -184,7 +184,7 @@ retail-etl-profile-source-data/
 ## 👤 Author
 
 **Priyam Kumari** · Data Engineering Intern
-🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) · 💻 [GitHub](https://github.com/your-username)
+🔗 [LinkedIn](https://www.linkedin.com/in/priyamkumarit/) · 💻 [GitHub](https://github.com/Priyam-cloud)
 
 ---
 
